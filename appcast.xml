@@ -3,12 +3,12 @@
     <channel>
         <title>CostFlow</title>
         <item>
-            <title>2.2</title>
-            <pubDate>Wed, 30 Dec 2026 17:09:38 +0100</pubDate>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>2.2</sparkle:shortVersionString>
+            <title>2.3</title>
+            <pubDate>Wed, 30 Dec 2026 17:50:26 +0100</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>2.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://devstone16.github.io/CostFlow/CostFlow.zip" length="4473818" type="application/octet-stream" sparkle:edSignature="r7oYBu/2o2lr916DNsifCEquWE5Y1poKREFLT7sCZexmhqkxUcpuH+WpjnLVyMjsD1O5/fBY+qCe5uftJhhABw=="/>
+            <enclosure url="https://devstone16.github.io/CostFlow/CostFlow.zip" length="4522150" type="application/octet-stream" sparkle:edSignature="gdwgzxbzGY96cqzBUnoKUe+bpeMGoW/nMD4OIcAitjEU6OTXnt5WRPkd+WnAqiz/QbRKtI0EglYlY16qxsQHCQ=="/>
         </item>
     </channel>
 </rss>
